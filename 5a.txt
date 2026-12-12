@@ -1,2 +1,6 @@
 hi
+HEAD
 hlo
+
+bye
+1cb96ba (committing third line in fb1 branch)
